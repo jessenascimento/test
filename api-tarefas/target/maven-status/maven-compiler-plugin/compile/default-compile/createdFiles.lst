@@ -1,0 +1,3 @@
+com\uninter\tarefas\model\Tarefa.class
+com\uninter\tarefas\controller\TarefaController.class
+com\uninter\tarefas\repository\TarefaRepository.class
